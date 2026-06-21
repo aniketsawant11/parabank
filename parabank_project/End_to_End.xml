@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+
+	<!-- Individual Feature Runners -->
+	<test name="Registration">
+		<classes>
+			<class name="runner.Registration_runner" />
+		</classes>
+	</test>
+
+	<test name="Login">
+		<classes>
+			<class name="runner.login_runner" />
+		</classes>
+	</test>
+
+
+	<test name="Transfer Funds">
+		<classes>
+			<class name="runner.transfer_funds_runner" />
+		</classes>
+	</test>
+
+	<test name="Bill Payment">
+		<classes>
+			<class name="runner.Bill_payment_runner" />
+		</classes>
+	</test>
+
+	<test name="Logout">
+		<classes>
+			<class name="runner.logout_runner" />
+		</classes>
+	</test>
+</suite> <!-- Suite -->
